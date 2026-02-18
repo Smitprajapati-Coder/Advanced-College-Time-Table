@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time-Table</title>
+    <style>
+        /* Body background image with a semi-transparent overlay */
+        body {
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBY70Tbvm7asm06CGKtM8TZtBop4aD12jxkQ&s'); /* Replace with your desired background image URL */
+            background-size: cover; /* Cover the entire background */
+            background-repeat: no-repeat; /* Do not repeat the image */
+            background-attachment: fixed; /* Keep the image fixed when scrolling */
+            position: relative; /* Needed for the pseudo-element overlay */
+        }
+
+        /* Pseudo-element for the transparent overlay */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(255, 255, 255, 0.7); /* White overlay with 70% opacity */
+            z-index: -1; /* Place it behind the content */
+        }
+
+        h1{text-align: center; height:100px; font-size: 20px;}
+        td{text-align: center;}
+        table, th, tr, td, h1, img {
+            border:1px solid black;
+            border-collapse: collapse;
+            vertical-align: middle; /* Changed from center for better visual alignment */
+            padding:2px;
+        }
+
+        /* Adjustments for the logos to ensure they are on top of the overlay */
+        img {
+            position: relative;
+            z-index: 0; /* Ensure images are not hidden by the overlay */
+        }
+
+        /* Styles for the table to ensure its content is visible through the overlay */
+        table {
+            background-color: transparent; /* Make table background transparent to see body background */
+            position: relative;
+            z-index: 0;
+        }
+
+        /* Specific styles for elements that already have a background color */
+        .highlighted-row { /* You might want to add a class to these for easier selection */
+            background-color: rgba(155, 153, 153, 0.7); /* Maintain grey background with some transparency */
+        }
+        
+        /* Applying the transparent grey to the specific cells that had #9b9999 */
+        table td[style*="background-color: #9b9999"],
+        table th[style*="background-color: #9b9999"] {
+            background-color: rgba(155, 153, 153, 0.7); /* 70% opaque grey */
+        }
+    </style>
+</head>
+<body>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcJJgqEAFe5diCwhM5tOObw2Gqa9m8ESauJg&s" alt="Cvmu Logo" style="float:left;height:100px;">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSizmAdMMjZ_tcKtjlWAVq3uz8np9IcQXRWLQ&s" alt="Mbit Logo" style="float:right;height:100px;">
+    <h1><b>Madhuben and Bhanubhai Institute of Technology<br>The Charutar Vidya Mandal (CVM) University<br>Timetable For The ODD Semester of Academic Year 2025 -2026<br>Program: B.TECH(I.T), Semester: 5</b></h1>
+    <table style="width:100%">
+        <tr>
+            <td> </td>
+            <td colspan="4">Faculty Code:</td>
+            <td colspan="4">Program Code:08</td>
+            <td colspan="4">Div No:5IT-2</td>
+            <td colspan="4">Room No:D-105</td>
+            <td colspan="2">Effective From:30/06/2025</td>
+        </tr>
+        <tr>
+            <th>Time</th>
+            <th colspan="4">MONDAY</th>
+            <th colspan="4">TUESDAY</th>
+            <th colspan="4">WEDNESDAY</th>
+            <th colspan="4">THURSDAY</th>
+            <th colspan="2">FRIDAY</th>
+            <th colspan="4">SATURDAY</th>
+        </tr>
+        <tr>
+            <th>9:05 to 9:55am</th>
+            <th rowspan="2">2A8<br>DAA<br>B-<br>003(3)-<br>1<br>JP</th>
+            <th rowspan="2">2B8<br>PY<br>B-<br>003(3)-<br>2<br>HG </th>
+            <th rowspan="2">2C8<br>SE<br>A-<br>105(1)<br>KY</th>
+            <th rowspan="2">2D8<br>WD<br>A-<br>105(2)<br>DK </th>
+            <th rowspan="2">2A8<br>WD<br>B003-1<br>DK </th>
+            <th rowspan="2">2B8<br>SE<br>B-109<br>PD</th>
+            <th rowspan="2">2C8<br>DAA<br>D-204<br>JP </th>
+            <th rowspan="2">2D8<br>PY<br>B003-2<br>HG</th>
+            <th rowspan="2">2A3-8<br>AI<br>B-<br>003(3)-<br>1<br>PSP</th>
+            <th rowspan="2">2A4-8<br>AI<br>B-<br>003(3)-<br>2<br>BSP</th>
+            <th rowspan="2">2C3-8<br>CS<br>A-<br>105(1)<br>KY </th>
+            <th rowspan="2">2C4-8<br>CS<br>A-<br>105(2)<br>NP </th>
+            <th rowspan="2">2A8<br>SE<br>A-<br>105(1)<br>KY</th>
+            <th rowspan="2">2B8<br>WD<br>A-<br>105(2)<br>DK </th>
+            <th rowspan="2">2C8<br>PY<br>B-<br>003(3)-<br>1<br>HG </th>
+            <th rowspan="2">2D8<br>DAA<br>B-<br>003(3)-<br>2<br>JP</th>
+            <th style="height:50px;"> </th>
+            <th rowspan="2">1,2 F2-8<br>FLEA<br>KP<br>D-304</th>
+        </tr>
+        <tr>
+            <th>10:00 to 10:50am</th>
+            <th>202090522 /<br>202090521<br>HM-B205/WC-<br>B213</th>
+        </tr>
+        <tr>
+            <th style="height:70px;">10:55 to 11:45am</th>
+            <th colspan="4">202044504<br>HG</th>
+            <th colspan="4">202045602<br>KY</th>
+            <th colspan="4">202044503 /202045607-(D-105)<br>BSP / NP</th>
+            <th colspan="4">202044503 /202045607-(D-105)<br>BSP / NP</th>
+            <th colspan="2">202045601<br>JP</th>
+        </tr>
+        <tr>
+            <th>11:50 to 12:40pm</th>
+            <th colspan="4">202090522/ 202005601 /<br>202090521<br>HM-B205/ SP-D105 /WC-<br>B213</th>
+            <th colspan="4">202044504<br>HG</th>
+            <th colspan="4">202044504<br>HG</th>
+            <th colspan="4">202090522/ 202005601 /<br>202090521<br>HM-B205/ SP-D105 /WC-<br>B213</th>
+            <th colspan="2">202044503 /202045607-(D-105)<br>BSP / NP</th>
+        </tr>
+        <tr>
+            <th>12:40 to 1:25pm</th>
+            <th colspan="23" style="height:30px;">LUNCH BREAK</th>
+        </tr>
+        <tr>
+            <th style="height:50px;">1:25 to 2:15pm</th>
+            <th colspan="4">202044505<br>DK</th>
+            <th rowspan="2">2A8<br>PY<br>B003-1<br>HG</th>
+            <th rowspan="2">2B8<br>DAA<br>D-204<br>JP</th>
+            <th rowspan="2">2C8<br>WD<br>B003-2<br>DK</th>
+            <th rowspan="2">2D8<br>SE<br>B-109<br>RB</th>
+            <th colspan="4">202045601<br>JP</th>
+            <th colspan="4">202045601<br>JP</th>
+            <th colspan="2">202045602<br>KY</th>
+        </tr>
+        <tr>
+            <th style="height:50px;">2:20 to 3:10pm</th>
+            <th colspan="4">202045601<br>JP</th>
+            <th colspan="4">202044505<br>DK</th>
+            <th colspan="4">202044505<br>DK</th>
+            <th colspan="2" class="highlighted-row">MINOR DEGREE LEC</th>
+        </tr>
+        <tr>
+            <th style="height:50px;">3:15 to 4:05pm</th>
+            <th colspan="4">202045602<br>KY</th>
+            <th colspan="4">202030521<br>TP</th>
+            <th colspan="4">202030521<br>TP</th>
+            <th colspan="4">202030521<br>TP</th>
+            <th colspan="2" class="highlighted-row">MINOR DEGREE LAB</th>
+        </tr>
+        <tr>
+            <th style="height:50px;">4:10 to 5:00pm</th>
+            <th colspan="4">LIBRARY</th>
+            <th colspan="4">LIBRARY</th>
+            <th colspan="4" class="highlighted-row">MINOR DEGREE LEC</th>
+            <th colspan="4" class="highlighted-row">MINOR DEGREE LEC</th>
+            <th colspan="2" class="highlighted-row">MINOR DEGREE LAB</th>
+        </tr>
+        <tr>
+            <th class="highlighted-row">SUBJECT<br>CODE</th>
+            <th colspan="6" class="highlighted-row" style="text-align: left;">NAME OF SUBJECT</th>
+            <th class="highlighted-row">L</th>
+            <th class="highlighted-row">T</th>
+            <th class="highlighted-row">P</th>
+            <th class="highlighted-row">C</th>
+            <th colspan="4" class="highlighted-row">SUBJECT CODE</th>
+            <th colspan="4" class="highlighted-row" style="text-align: left;">NAME OF SUBJECT</th>
+            <th class="highlighted-row" style="width:40px;">L</th>
+            <th class="highlighted-row" style="width:40px;">T</th>
+            <th class="highlighted-row" style="width:40px;">P</th>
+            <th class="highlighted-row" style="width:40px;">C</th>
+        </tr>
+        <tr>
+            <td class="highlighted-row">202044504</td>
+            <td colspan="6" class="highlighted-row" style="text-align: left;">Programming with Python</td>
+            <td class="highlighted-row">3</td>
+            <td class="highlighted-row">0</td>
+            <td class="highlighted-row">2</td>
+            <td class="highlighted-row">4</td>
+            <td colspan="4" class="highlighted-row">202045607</td>
+            <td colspan="4" class="highlighted-row" style="text-align: left;">Cyber Security (PROF. ELEC. – I)</td>
+            <td class="highlighted-row">3</td>
+            <td class="highlighted-row">0</td>
+            <td class="highlighted-row">2</td>
+            <td class="highlighted-row">4</td>
+        </tr>
+        <tr>
+            <td class="highlighted-row">202044505</td>
+            <td colspan="6" class="highlighted-row" style="text-align: left;">Web Development</td>
+            <td class="highlighted-row">3</td>
+            <td class="highlighted-row">0</td>
+            <td class="highlighted-row">2</td>
+            <td class="highlighted-row">4</td>
+            <td colspan="4" class="highlighted-row">202030521</td>
+            <td colspan="4" class="highlighted-row" style="text-align: left;">Disaster Management (Open Elective – I)</td>
+            <td class="highlighted-row">3</td>
+            <td class="highlighted-row">0</td>
+            <td class="highlighted-row">0</td>
+            <td class="highlighted-row">3</td>
+        </tr>
+        <tr>
+            <td class="highlighted-row">202045601</td>
+            <td colspan="6" class="highlighted-row" style="text-align: left;">Design And Analysis of Algorithms</td>
+            <td class="highlighted-row">4</td>
+            <td class="highlighted-row">0</td>
+            <td class="highlighted-row">2</td>
+            <td class="highlighted-row">5</td>
+            <td colspan="4" class="highlighted-row">202090522</td>
+            <td colspan="4" class="highlighted-row" style="text-align: left;">Project Management (Open Elective – I)</td>
+            <td class="highlighted-row">3</td>
+            <td class="highlighted-row">0</td>
+            <td class="highlighted-row">0</td>
+            <td class="highlighted-row">3</td>
+        </tr>
+        <tr>
+            <td class="highlighted-row">202045602</td>
+            <td colspan="6" class="highlighted-row" style="text-align: left;">Software Engineering</td>
+            <td class="highlighted-row">3</td>
+            <td class="highlighted-row">0</td>
+            <td class="highlighted-row">2</td>
+            <td class="highlighted-row">4</td>
+            <td colspan="4" class="highlighted-row">202090521</td>
+            <td colspan="4" class="highlighted-row" style="text-align: left;">Non-Conventional Energy Sources(Open Elective – I)</td>
+            <td class="highlighted-row">3</td>
+            <td class="highlighted-row">0</td>
+            <td class="highlighted-row">0</td>
+            <td class="highlighted-row">3</td>
+        </tr>
+        <tr>
+            <td class="highlighted-row">202044503</td>
+            <td colspan="6" class="highlighted-row" style="text-align: left;">Artificial Intelligence (PROF. ELEC. – I)</td>
+            <td class="highlighted-row">3</td>
+            <td class="highlighted-row">0</td>
+            <td class="highlighted-row">2</td>
+            <td class="highlighted-row">4</td>
+            <td colspan="4" class="highlighted-row">202005601</td>
+            <td colspan="4" class="highlighted-row" style="text-align: left;">Fuzzy Logic with Engineering Applications</td>
+            <td class="highlighted-row">2</td>
+            <td class="highlighted-row">0</td>
+            <td class="highlighted-row">2</td>
+            <td class="highlighted-row">3</td>
+        </tr>
+        <tr>
+            <td colspan="23" style="height:10px;"></td>
+        </tr>
+        <tr>
+            <td colspan="5" style="text-align: left;">PSP-Ms.Priyankaben Suryakant Panchal</td>
+            <td colspan="6" style="text-align: left;">DK-Mr.Dhruval Kachhiya</td>
+            <td colspan="6" style="text-align: left;">HM-Mr.Himanshu Mevada</td>
+            <td colspan="7" style="text-align: left;">KP-Ms.Khushbu Patel</td>
+        </tr>
+        <tr>
+            <td colspan="5" style="text-align: left;">RB-Ms.Roma Barot</td>
+            <td colspan="6" style="text-align: left;">NP-Mr.Nitin Patel</td>
+            <td colspan="6" style="text-align: left;">TP-Mr.Tapan Patel</td>
+            <td colspan="7" style="text-align: left;">SP-Ms.Sejal Patel</td>
+        </tr>
+        <tr>
+            <td colspan="5" style="text-align: left;">BSP-Ms.Bhumika Prajapati</td>
+            <td colspan="6" style="text-align: left;">JP- Prof. Jayshri Patil</td>
+            <td colspan="6" style="text-align: left;">WC--Mr.Walsh Critian</td>
+            <td colspan="7" style="text-align: left;">HG-Mr.Harsh Goshwami</td>
+        </tr>
+        <tr>
+            <th colspan="5" style="text-align: left; vertical-align: text-top;">Prepared by: Mr.Dhruval Kachhiya</th>
+            <th colspan="6" style="text-align: left; vertical-align: text-top;">Verified by HOD:Ms.Jagruti H Prajapati</th>
+            <th colspan="14" style="text-align: left; height:10px; vertical-align: text-top;">Principal: Dr.Maulika Patel</th>
+        </tr>
+        <caption><b>Smit Arvindbhai Prajapati: 12302080701121: 5-IT-2 </b></caption>
+    </table>
+</body>
+</html>
